@@ -24,3 +24,17 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 *.local
+# TypeScript cache
+*.tsbuildinfo
+
+# Nesting, Graphify & AI Agents
+graphify-out/
+.agents/
+kb_database.md
+configFiles
+agentsIgnore
+git
+.antigravityignore
+.claudeignore
+.geminiignore
+.graphifyignore
